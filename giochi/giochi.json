@@ -22,7 +22,9 @@
   {"sigla": "SNES", "nome": "Super Nintendo"},
   {"sigla": "Amiga", "nome": "Amiga"},
   {"sigla": "MSX", "nome": "MSX"},
-  {"sigla": "Saturn", "nome": "Saturn"}
+  {"sigla": "Saturn", "nome": "Saturn"},
+  {"sigla": "32X", "nome": "Sega 32X"},
+  {"sigla": "3DO", "nome": "3DO"}
  ],
  "giochi": [
   {"titolo": "Wonder Boy in Monster Land", "piattaforma": "Arcade", "data": "2021-04-25", "nota": "1cc", "link": ["https://youtu.be/vQ43FWYtLgU"], "durata": "39m 13s"},
@@ -284,6 +286,9 @@
   {"titolo": "Tail Gator", "piattaforma": "GB", "data": "2026-11-17", "nota": "", "link": ["https://youtu.be/uZJisQQpMRg"], "durata": "1h 12m 3s"},
   {"titolo": "Gargoyle's Quest", "piattaforma": "GB", "data": "2026-11-20", "nota": "", "link": ["https://youtu.be/4uTHIm9phU0"], "durata": "2h 32m 42s"},
   {"titolo": "Cybernoid", "piattaforma": "C64", "data": "2026-11-21", "nota": "", "link": ["https://youtu.be/M6AiFkvDTOQ"], "durata": "17m 56s"},
-  {"titolo": "Giana Power Edition 2023", "piattaforma": "C64", "data": "2026-11-21", "nota": "", "link": ["https://youtu.be/iIvsF_uNZOM"], "durata": "16m 58s"}
+  {"titolo": "Giana Power Edition 2023", "piattaforma": "C64", "data": "2026-11-21", "nota": "", "link": ["https://youtu.be/iIvsF_uNZOM"], "durata": "16m 58s"},
+  {"titolo": "Knuckles Chaotix", "piattaforma": "32X", "data": "2026-11-24", "nota": "", "link": ["https://youtu.be/QhTkJ2yHRHE", "https://youtu.be/EBXJfwnmjCI"], "durata": "3h 3m 43s"},
+  {"titolo": "Night Trap", "piattaforma": "3DO", "data": "2026-11-25", "nota": "Sottotitoli in italiano", "link": ["https://youtu.be/36uxSe6deBY"], "durata": "1h 40m 6s"},
+  {"titolo": "SD Valis", "piattaforma": "MD", "data": "2026-12-01", "nota": "", "link": ["https://youtu.be/VAskbonhOZ8"], "durata": "43m 47s"}
  ]
 }
