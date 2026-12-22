@@ -24,7 +24,8 @@
   {"sigla": "MSX", "nome": "MSX"},
   {"sigla": "Saturn", "nome": "Saturn"},
   {"sigla": "32X", "nome": "Sega 32X"},
-  {"sigla": "3DO", "nome": "3DO"}
+  {"sigla": "3DO", "nome": "3DO"},
+  {"sigla": "Web", "nome": "Web (browser)"}
  ],
  "giochi": [
   {"titolo": "Wonder Boy in Monster Land", "piattaforma": "Arcade", "data": "2021-04-25", "nota": "1cc", "link": ["https://youtu.be/vQ43FWYtLgU"], "durata": "39m 13s"},
@@ -293,6 +294,7 @@
   {"titolo": "Battle Squadron 2", "piattaforma": "Amiga", "data": "2026-12-10", "nota": "", "link": ["https://youtu.be/wGM8UNh6--k"], "durata": "9m 28s"},
   {"titolo": "Castlevania AGA", "piattaforma": "Amiga", "data": "2026-12-10", "nota": "", "link": ["https://youtu.be/Hc3EfeoRBrE"], "durata": "23m 15s"},
   {"titolo": "Vikings 2 - The New World", "piattaforma": "C64", "data": "2026-12-17", "nota": "", "link": ["https://youtu.be/8jYVZzDIzA4"], "durata": "14m 23s"},
-  {"titolo": "Volley Smash", "piattaforma": "C64", "data": "2026-12-17", "nota": "", "link": ["https://youtu.be/d_u8hnXbFAM", "https://youtu.be/H2oJImdVAuk", "https://youtu.be/D-qThaJCTwU"], "durata": "2h 53m 59s"}
+  {"titolo": "Volley Smash", "piattaforma": "C64", "data": "2026-12-17", "nota": "", "link": ["https://youtu.be/d_u8hnXbFAM", "https://youtu.be/H2oJImdVAuk", "https://youtu.be/D-qThaJCTwU"], "durata": "2h 53m 59s"},
+  {"titolo": "Kenobisboch vs la Cassettina", "piattaforma": "Web", "data": "2026-12-17", "nota": "", "link": ["https://youtu.be/eia-Ts29hxg"], "durata": "6m 5s"}
  ]
 }
